@@ -1,0 +1,17 @@
+.DS_Store
+.build/
+.swiftpm/
+dist/
+*.xcodeproj
+xcuserdata/
+.env
+.env.*
+*.pem
+*.enc
+/.config/
+/.cloudflared/
+/.cloudflare/
+/default.json
+/AGENTS.md
+/.codex/
+/.agents/
